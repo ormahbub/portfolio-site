@@ -1,0 +1,52 @@
+.experience-section {
+  padding: 20px 0;
+}
+
+.experience-cards {
+  display: grid;
+  gap: 20px;
+}
+
+.exp-card {
+  padding: 25px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.light-mode .exp-card {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode .exp-card {
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.exp-card:hover {
+  transform: translateY(-3px);
+}
+
+.exp-year {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #667eea;
+  margin-bottom: 10px;
+}
+
+.exp-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.exp-company {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.exp-desc {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  line-height: 1.5;
+}

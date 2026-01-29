@@ -1,0 +1,19 @@
+.light-mode {
+  background: var(--light-bg);
+  color: #212529;
+}
+
+.dark-mode {
+  background: var(--dark-bg);
+  color: #ffffff;
+}
+
+.light-mode .code-block {
+  background: rgba(0, 0, 0, 0.8);
+  color: #00ff9d;
+}
+
+.dark-mode .code-block {
+  background: rgba(0, 0, 0, 0.9);
+  color: #00ff9d;
+}

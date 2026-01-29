@@ -1,0 +1,13 @@
+.desktop-layout {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.light-mode.desktop-layout {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.dark-mode.desktop-layout {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+}

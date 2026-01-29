@@ -1,0 +1,12 @@
+.code-symbol {
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+}
+
+.light-mode .code-symbol {
+  color: #667eea;
+}
+
+.dark-mode .code-symbol {
+  color: #74b9ff;
+}

@@ -1,0 +1,56 @@
+.testimonials-section {
+  padding: 20px 0;
+}
+
+.testimonials {
+  display: grid;
+  gap: 20px;
+}
+
+.testimonial-card {
+  padding: 30px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.light-mode .testimonial-card {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode .testimonial-card {
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.quote-icon {
+  font-size: 4rem;
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  opacity: 0.2;
+}
+
+.testimonial-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-style: italic;
+  padding-left: 20px;
+}
+
+.testimonial-author {
+  display: flex;
+  flex-direction: column;
+  padding-left: 20px;
+}
+
+.author-name {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.author-role {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
